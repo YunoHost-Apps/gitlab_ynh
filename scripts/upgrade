@@ -309,17 +309,22 @@ if [ "$pages_enable" -eq 1 ]; then
 		shopt -u extglob
 		pages_url=${pages_url%/}
 
+		ynh_script_progression "Configuring GitLab Pages..."
+
 		# Check if permission already exists
 		if ! yunohost user permission list "$app" --json | jq -e ".permissions.\"${app}.pages\"" > /dev/null 2>&1; then
 			# Warn if another app is on the pages domain
 			if yunohost user permission list --json | jq -e ".permissions[] | select(.url != null) | select(.url | startswith(\"$pages_url/\"))" > /dev/null 2>&1; then
 				ynh_print_warn "An app is already installed on $pages_url. GitLab Pages may not work correctly."
 			fi
-			ynh_script_progression "Configuring GitLab Pages..."
-			ynh_config_add --template="nginx-pages.conf" --destination="/etc/nginx/conf.d/${pages_url}.d/${app}-pages.conf"
 			# NOTE: Using ynh_""permission_create instead of manifest resource because
 			# the pages permission URL depends on pages_url which is optional and dynamic
 			ynh_""permission_create --permission="pages" --url="${pages_url}/" --allowed="visitors"
+		fi
+
+		# Overwrite the nginx configuration only if it's allowed, but always create it if it's missing
+		if [ "$overwrite_nginx" -eq 1 ] || [ ! -e "/etc/nginx/conf.d/${pages_url}.d/${app}-pages.conf" ]; then
+			ynh_config_add --template="nginx-pages.conf" --destination="/etc/nginx/conf.d/${pages_url}.d/${app}-pages.conf"
 		fi
 	fi
 fi
