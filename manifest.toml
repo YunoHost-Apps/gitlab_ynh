@@ -5,7 +5,7 @@ name = "GitLab"
 description.en = "Git-repository manager providing wiki, issue-tracking and CI/CD pipeline features"
 description.fr = "Gestionnaire de dépôts Git proposant des fonctionnalités de wiki, suivi de bugs et de pipeline CI/CD"
 
-version = "19.6.4~ynh1"
+version = "19.7.0~ynh1"
 
 maintainers = ["kay0u"]
 
@@ -106,55 +106,55 @@ ram.runtime = "2000M"
             prefetch = false
             extract = false
             rename = "gitlab-ce.deb"
-            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/bullseye/gitlab-ce_19.6.4-ce.0_amd64.deb/download.deb"
-            amd64.sha256 = "6cb9ce7d7963f182b2b98c25d6bf47bff9a34cdb71160a4a241d3d9181ab595b"
-            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/bullseye/gitlab-ce_19.6.4-ce.0_arm64.deb/download.deb"
-            arm64.sha256 = "35ab704ac5bb1d6d0970170713518cb6b8d221c9e0cd1951e49dd728988dc051"
+            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/bullseye/gitlab-ce_19.7.0-ce.0_amd64.deb/download.deb"
+            amd64.sha256 = "d4d113c94b64982595b7402d63b36854f22b5b473c3d683dbe7dda87fc97532e"
+            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/bullseye/gitlab-ce_19.7.0-ce.0_arm64.deb/download.deb"
+            arm64.sha256 = "93b322fe25c6f2b2de521fa520397870a0f721f9763b25e5c51139a900b15282"
 
         [resources.sources.latest_ce_bookworm]
             prefetch = false
             extract = false
             rename = "gitlab-ce.deb"
-            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/bookworm/gitlab-ce_19.6.4-ce.0_amd64.deb/download.deb"
-            amd64.sha256 = "ac347e467c54970246269265cca3b7eb8a9943c9cd5a7c82099e032ac68262cb"
-            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/bookworm/gitlab-ce_19.6.4-ce.0_arm64.deb/download.deb"
-            arm64.sha256 = "67a6c72894a88dbb28a4cd8184be379c6e4f87aec493ca4ae818f0332430633b"
+            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/bookworm/gitlab-ce_19.7.0-ce.0_amd64.deb/download.deb"
+            amd64.sha256 = "de57e2283ede6e1478c527d538ebb5132f813264943f2fa415843d74676b0c09"
+            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/bookworm/gitlab-ce_19.7.0-ce.0_arm64.deb/download.deb"
+            arm64.sha256 = "bf789e61ef71f4ac91a49ca47819029edf873725badbbc13e4d6714ef8b27e00"
 
         [resources.sources.latest_ce_trixie]
             prefetch = false
             extract = false
             rename = "gitlab-ce.deb"
-            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/trixie/gitlab-ce_19.6.4-ce.0_amd64.deb/download.deb"
-            amd64.sha256 = "8cb1dd0840774b8f0a83025fbbfdcd31ebbc5e18f0c62a9fd97cd4f02229b9ce"
-            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/trixie/gitlab-ce_19.6.4-ce.0_arm64.deb/download.deb"
-            arm64.sha256 = "1866dad04948b462e3eeaab06866be021e10d361b2a4958077da4411bcf4cac4"
+            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/trixie/gitlab-ce_19.7.0-ce.0_amd64.deb/download.deb"
+            amd64.sha256 = "405e7ebc0427d1f1eb3c178503f81a20fd95a69bd0752273f5f340ae35911938"
+            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ce/packages/debian/trixie/gitlab-ce_19.7.0-ce.0_arm64.deb/download.deb"
+            arm64.sha256 = "f6d9dc0660bb76e2453928c4795304c9afbd3d465077714103a52da37b43a269"
 
         [resources.sources.latest_ee_bullseye]
             prefetch = false
             extract = false
             rename = "gitlab-ee.deb"
-            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/bullseye/gitlab-ee_19.6.4-ee.0_amd64.deb/download.deb"
-            amd64.sha256 = "9fcc8c16a83bdc092d8dafb4bb07ceb70eae46d5d0700c918093021db4c56545"
-            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/bullseye/gitlab-ee_19.6.4-ee.0_arm64.deb/download.deb"
-            arm64.sha256 = "c02eb5cb6b027e1342e9115344aec44f773362d3df82e580db29ca7abd7285c8"
+            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/bullseye/gitlab-ee_19.7.0-ee.0_amd64.deb/download.deb"
+            amd64.sha256 = "cf6ecc4bfaf6d9066e4088358f4d1536a99ccc00331e90aaf1adf37412ff7f36"
+            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/bullseye/gitlab-ee_19.7.0-ee.0_arm64.deb/download.deb"
+            arm64.sha256 = "32370bd4fbe261ffb47500d0a053995959db9b36e2826fa7402eaee3ee3d0ce5"
 
         [resources.sources.latest_ee_bookworm]
             prefetch = false
             extract = false
             rename = "gitlab-ee.deb"
-            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/bookworm/gitlab-ee_19.6.4-ee.0_amd64.deb/download.deb"
-            amd64.sha256 = "23f72b603240bffb302ef78eb7ee26ba9108f909ebccadd97427ffcac73be405"
-            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/bookworm/gitlab-ee_19.6.4-ee.0_arm64.deb/download.deb"
-            arm64.sha256 = "3d585cb9327b73238bc050944a76e655b78209f972dfbc1c03a4418827bb83d7"
+            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/bookworm/gitlab-ee_19.7.0-ee.0_amd64.deb/download.deb"
+            amd64.sha256 = "a54c6f29e5fae8a24f305ad71b885b13f7d3c4cb68d65a0e6f1600348587fb32"
+            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/bookworm/gitlab-ee_19.7.0-ee.0_arm64.deb/download.deb"
+            arm64.sha256 = "b0cbd6034bb6f8aea546e324666d25035e3f9bb29676b6a4e619ee7de65a7a14"
 
         [resources.sources.latest_ee_trixie]
             prefetch = false
             extract = false
             rename = "gitlab-ee.deb"
-            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/trixie/gitlab-ee_19.6.4-ee.0_amd64.deb/download.deb"
-            amd64.sha256 = "60cc8ac0e58d8d8e36f82470afad52ddc7f4641c8b2e86259b64b5928623895b"
-            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/trixie/gitlab-ee_19.6.4-ee.0_arm64.deb/download.deb"
-            arm64.sha256 = "05f0f4831de1f63515340a0cb60d8824f71995646aaa94c3330f25ca699286be"
+            amd64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/trixie/gitlab-ee_19.7.0-ee.0_amd64.deb/download.deb"
+            amd64.sha256 = "fbc2fc4a18a2b0dc53ccd3026477910b25ec9e0ccfea97c48988f592e600dfb2"
+            arm64.url = "https://packages.gitlab.com/gitlab/gitlab-ee/packages/debian/trixie/gitlab-ee_19.7.0-ee.0_arm64.deb/download.deb"
+            arm64.sha256 = "c26cb6a6e275352ebed69175ae53c6df32538af023d95f6ff128d8a7752eb6db"
 
         # GitLab CE 19.5.11
         [resources.sources.v19_5_11_ce_bullseye]
